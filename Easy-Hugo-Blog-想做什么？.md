@@ -1,0 +1,1 @@
+Easy Hugo Blog（EHB）是一个使用 Hugo 创建的 template repo。帮助你在 GitHub 上通过 GitHub Pages 功能快速创建一个静态的博客。
