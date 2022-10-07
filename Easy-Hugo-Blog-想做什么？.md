@@ -4,4 +4,4 @@ Easy Hugo Blog（EHB）是一个使用 Hugo 创建的 template 仓库。帮助�
 
 * 集成 [gitfx 插件](https://gitx.io/post/hugo-with-gitfx-zh_cn/)，方便在博客中插入代码文件，同时自动显示代码执行的输出
 * 集成 [hugo-with-github-issues](https://github.com/skyfe79/hugo-with-github-issues) Action，可以在 issues 中写博客，自动发布到 GitHub Pages 站点
-* 集成 [peaceiris/actions-gh-pages](https://github.com/peaceiris/actions-gh-pages) Action，可以自动发布到 <你的 GitHub 用户名>.github.io 的站点
+* 集成 [peaceiris/actions-gh-pages](https://github.com/peaceiris/actions-gh-pages) Action，可以自动发布到 <你的 GitHub 用户名/组织名称>.github.io 的站点
