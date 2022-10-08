@@ -1,4 +1,4 @@
-Easy Hugo Blog（EHB）是一个使用 Hugo 创建的 template 仓库。帮助你在 GitHub 上通过 GitHub Pages 功能快速创建一个静态的博客。只需要点击 [Use this template](https://github.com/openpress/easy-hugo-blog/generate) 按钮即可创建一个自己的仓库，快速开始。
+Easy Hugo Blog（EHB）是一个使用 Hugo 创建的 template 仓库。帮助你在 GitHub 上通过 GitHub Pages 功能快速创建一个静态的博客。只需要点击 [Use this template](https://github.com/openpress/easy-hugo-blog/generate) 按钮即可创建一个自己的仓库，快速开始，免除你从头开始配置调试一个 Hugo 博客的工作。
 
 通过集成一些 GitHub Actions，可以很方便的发布/更新博客内容：
 
