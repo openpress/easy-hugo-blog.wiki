@@ -5,6 +5,7 @@
 2. 在 `content/post` 目录下发布新的文章，推送到仓库后，会自动发布到 `gh-pages` 分支
 
 3. 在仓库的 setting 里找到 Pages 配置页，将分支设置为 `gh-pages` 
+
 ![WX20221008-081853@2x](https://user-images.githubusercontent.com/1658618/194678227-1bd97f07-46e6-4d76-b3db-b77d9ef78b82.png)
 
 4. 稍过一两分钟，打开站点页面，会看到已经发布的内容
